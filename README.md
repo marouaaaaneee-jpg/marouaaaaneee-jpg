@@ -1,17 +1,22 @@
 # Bonjour, moi c’est Marouane 👋
 
-Étudiant en ingénierie bioinformatique, je développe mes compétences en programmation, bases de données et analyse de données.
+Étudiant en ingénierie bioinformatique, je m’intéresse à la programmation, aux bases de données et à l’analyse de données.
 
 ## Compétences
 
-- **Programmation** · C, Java
-- **Bases de données** · SQL, modélisation relationnelle
-- **Centres d’intérêt** · Bioinformatique et science des données
+- **Programmation** · C, Java, Python
+- **Bases de données** · SQL, SQLite, modélisation relationnelle
+- **Analyse de données** · Régression linéaire, NumPy, scikit-learn
 
-## Projet à découvrir
+## Projets sélectionnés
 
-[**Portfolio de programmation**](https://github.com/marouaaaaneee-jpg/portfolio-programmation) — une sélection de projets pédagogiques documentés en C, Java et SQL, avec des instructions pour les exécuter.
+Les projets pédagogiques ci-dessous ont été adaptés et documentés avec des instructions d’exécution.
 
-## À propos de ce profil
+| Projet | Technologies |
+|---|---|
+| [Calculatrice en ligne de commande](https://github.com/marouaaaaneee-jpg/portfolio-programmation/tree/main/calculatrice-c) | C11 |
+| [Registre d’étudiants](https://github.com/marouaaaaneee-jpg/portfolio-programmation/tree/main/registre-java) | Java |
+| [Inventaire de pharmacie](https://github.com/marouaaaaneee-jpg/portfolio-programmation/tree/main/inventaire-sql) | SQL · SQLite |
+| [Régression linéaire](https://github.com/marouaaaaneee-jpg/portfolio-programmation/tree/main/regression_python) | Python · scikit-learn |
 
-Je partage ici des exercices adaptés et des projets d’apprentissage pour illustrer ma progression technique.
+[Consulter le portfolio complet](https://github.com/marouaaaaneee-jpg/portfolio-programmation)
